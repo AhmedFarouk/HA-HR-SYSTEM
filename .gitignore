@@ -1,0 +1,33 @@
+# Local settings and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+/config/local.php
+/config/local.*
+# Employee documents, exports, data and backups
+/assets/uploads/
+/uploads/
+/storage/
+/exports/
+/backups/
+*.csv
+*.xlsx
+*.xls
+*.log
+*.zip
+*.db
+*.sqlite*
+*.dump
+*.bak
+*.sql
+!/installer/schema.sql
+!/docs/database_schema.sql
+/vendor/
+/node_modules/
+.idea/
+.vscode/
+.DS_Store
